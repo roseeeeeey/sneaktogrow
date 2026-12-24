@@ -1,0 +1,13 @@
+{
+  "config.sneaktogrow.title": "Sneak to Grow",
+  "config.sneaktogrow.enabled": "Enabled",
+  "config.sneaktogrow.enabled.description": "Turns the mod on or off. These settings work in singleplayer and in worlds you host. A dedicated server uses its own config file.",
+  "config.sneaktogrow.radius": "Radius",
+  "config.sneaktogrow.radius.description": "How many blocks away, sideways, crops are affected.",
+  "config.sneaktogrow.interval": "Interval (ticks)",
+  "config.sneaktogrow.interval.description": "How often crops get a boost while you sneak. 20 ticks is one second. Lower is faster.",
+  "config.sneaktogrow.chance": "Chance (%)",
+  "config.sneaktogrow.chance.description": "Chance for each crop to get a boost each time. Higher is faster.",
+  "config.sneaktogrow.particles": "Particles",
+  "config.sneaktogrow.particles.description": "Show green sparkles when a crop grows."
+}

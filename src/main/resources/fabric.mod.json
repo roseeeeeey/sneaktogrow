@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sneaktogrow",
+  "version": "${version}",
+  "name": "Sneak to Grow",
+  "description": "Sneak near crops to make them grow faster.",
+  "authors": ["__roseee"],
+  "license": "MIT",
+  "icon": "assets/sneaktogrow/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["sneaktogrow.SneakToGrow"],
+    "modmenu": ["sneaktogrow.client.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "yet_another_config_lib_v3": ">=3.8.1"
+  },
+  "suggests": { "modmenu": "*" }
+}
